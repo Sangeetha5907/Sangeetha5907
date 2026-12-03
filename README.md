@@ -1,8 +1,4 @@
 
-<img align="right"
-     width="310"
-     src="./anime-girl.png"
-     alt="Sangeetha Anime Developer"/>
 
 <!-- ================================================== -->
 <!-- SANGEETHA V - PREMIUM GITHUB PROFILE -->
@@ -28,7 +24,12 @@
 
 <div align="center">
 
-<img align="right" width="310" src="./anime-girl.png" alt="Anime girl coding at a neon workstation"/>
+
+<img align="right"
+     width="310"
+     src="./anime-girl.png"
+     alt="Sangeetha Anime Developer"/>
+
 
 </div>
 
