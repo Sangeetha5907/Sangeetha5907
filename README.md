@@ -1,38 +1,7 @@
+<div align="center">
 
-## 🚀 Featured Projects
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=YOUR%20NAME&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58" width="100%" />
 
-A collection of projects showcasing my skills in web development and UI design.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF2E63&center=true&vCenter=true&width=600&lines=Building+intelligent+systems;Full-Stack+Developer;Open+to+opportunities" />
 
-### 🧋 Bubble Tea Website
-A responsive website featuring an attractive UI and interactive elements.
-
-**Technologies:** HTML | CSS | JavaScript
-
-🔗 [Live Demo](YOUR_LIVE_DEMO_LINK) | [Source Code](YOUR_GITHUB_REPO_LINK)
-
----
-
-### 🧢 Crazy Cap
-A creative frontend website built with modern layouts and responsive design.
-
-**Technologies:** HTML | CSS
-
-🔗 [Live Demo](YOUR_LIVE_DEMO_LINK) | [Source Code](YOUR_GITHUB_REPO_LINK)
-
----
-
-### 🏢 Smart Workplace Management
-A web-based platform for managing workplace issues and resources.
-
-**Technologies:** HTML | CSS | JavaScript
-
-🔗 [Live Demo](YOUR_LIVE_DEMO_LINK) | [Source Code](YOUR_GITHUB_REPO_LINK)
-
----
-
-### 🎧 DJ Webpage
-A modern and responsive DJ website with creative layouts and animations.
-
-**Technologies:** HTML | CSS | JavaScript
-
-🔗 [Live Demo](YOUR_LIVE_DEMO_LINK) | [Source Code](YOUR_GITHUB_REPO_LINK)
+</div>
